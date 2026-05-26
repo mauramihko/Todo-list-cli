@@ -95,7 +95,6 @@ while True:
             print("-" * 20)
             try:
                 nomor = int(input("Nomor tugas yang dihapus: "))
-                # SINTAKS SUDAH DIPERBAIKI (Ditambahkan kata 'nomor' setelah and)
                 if nomor > 0 and nomor <= len(daftar_tugas):
                     nama_terhapus = daftar_tugas[nomor - 1]["nama"]
                     daftar_tugas.pop(nomor - 1)
